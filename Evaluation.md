@@ -18,3 +18,9 @@ So, both provide the actual query, and a description of the information need tha
 Give a small set of clear guidelines for judging the results, and let your judges follow these guidelines. 
 It is far more interesting to have difficult queries (both for the search engine and for the judges) than to have queries on which all ten retrieved documents are relevant. So, try to create a good list of information needs. 
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
+
+## What did we do and why
+
+## What worked and what didnt
+
+## Evaluation
