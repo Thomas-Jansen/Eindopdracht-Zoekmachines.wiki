@@ -5,3 +5,6 @@ Let a user be able to search in several fields, also in several fields simultean
 ## What worked and what didnt
 
 ## Evaluation
+
+![alt text](https://github.com/Thomas-Jansen/Eindopdracht-Zoekmachines/blob/master/screenshots/advanced-search-a.png)
+![alt text](https://github.com/Thomas-Jansen/Eindopdracht-Zoekmachines/blob/master/screenshots/advanced-search-b.png)
