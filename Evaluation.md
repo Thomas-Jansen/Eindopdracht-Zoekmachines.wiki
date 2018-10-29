@@ -23,6 +23,7 @@ Change the ranking of your system, compute the average precision at 10 using you
 
 ## Queries
 
+```
 <topic number="1"  >
     <query>kaas</query>
     <description>Find question about cheese.
@@ -57,3 +58,4 @@ Change the ranking of your system, compute the average precision at 10 using you
     </description>
 
 </topic>
+```
