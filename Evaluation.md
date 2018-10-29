@@ -19,6 +19,10 @@ Give a small set of clear guidelines for judging the results, and let your judge
 It is far more interesting to have difficult queries (both for the search engine and for the judges) than to have queries on which all ten retrieved documents are relevant. So, try to create a good list of information needs. 
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
 
+## General
+
+The final product is sadly rushed and has quite some room for improvement. Given more time (By starting sooner) we would have created a more user friendly UI with room to fully implement an advanced search and show a fully interactive wordcloud. The product provides a basic implementation of a search engine based in a terminal. 
+
 ## Kappa
 
 ## Queries
