@@ -19,8 +19,41 @@ Give a small set of clear guidelines for judging the results, and let your judge
 It is far more interesting to have difficult queries (both for the search engine and for the judges) than to have queries on which all ten retrieved documents are relevant. So, try to create a good list of information needs. 
 Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.
 
-## What did we do and why
+## Kappa
 
-## What worked and what didnt
+## Queries
 
-## Evaluation
+<topic number="1"  >
+    <query>kaas</query>
+    <description>Find question about cheese.
+    </description>
+
+</topic>
+
+<topic number="2"  >
+    <query>voetbal</query>
+    <description>Find question about soccer
+    </description>
+
+</topic>
+
+<topic number="3"  >
+    <query>computer</query>
+    <description>Find question about computers
+    </description>
+
+</topic>
+
+<topic number="4"  >
+    <query>konijn</query>
+    <description>Find question about rabbits
+    </description>
+
+</topic>
+
+<topic number="5"  >
+    <query>banaan</query>
+    <description>Find question about bananas
+    </description>
+
+</topic>
