@@ -6,6 +6,6 @@ Do one of the following:
 
 ## What did we do and why
 
-## What worked and what didnt
+We used a python wordcloud package to create a wordcloud from the most common words in the result of the queries excluding a few common words. This package provided a  fast and easy way to create a wordcloud and gave us time to focus on finishing the product.
 
 ## Evaluation
