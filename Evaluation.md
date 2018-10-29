@@ -26,6 +26,7 @@ The final product is sadly rushed and has quite some room for improvement. Given
 ## Kappa
 
 ![alt text](https://github.com/Thomas-Jansen/Eindopdracht-Zoekmachines/blob/master/screenshots/kappa.png)
+![alt text](https://github.com/Thomas-Jansen/Eindopdracht-Zoekmachines/blob/master/screenshots/kappa-excel.png)
 
 ## Queries
 
