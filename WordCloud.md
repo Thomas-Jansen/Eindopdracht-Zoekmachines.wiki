@@ -7,3 +7,5 @@ We used a python wordcloud package to create a wordcloud from the most common wo
 ## Evaluation
 
 Our wordcloud is a nice collection of related words found in the results of a query but these are not the most relevant words for the user. In the future we would filter more of the common words out of the wordcloud and make full use of the elasticsearch "significant text aggregation" functionality to create a more usefull wordcloud.
+
+![alt text](https://github.com/Thomas-Jansen/Eindopdracht-Zoekmachines/blob/master/screenshots/simple-search-b.png)
