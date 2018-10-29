@@ -2,7 +2,7 @@ The basic search engine we know and love from google
 
 ## What did we do and why
 
-We eventually chose to work with the cloud implementation of elasticsearch. This was usefull for our group because using the cloud ment that all members of the group could work without having to install elasticsearch on their own machine. In doing this we had to retrieve the data from the cloud and perform a search within the textfields using elasticsearch. After having done that we return the results as hyperlinks to the user, taking them to the right webpage. 
+We eventually chose to work with the cloud implementation of elasticsearch. This was usefull for our group because using the cloud meant that all members of the group could work without having to install elasticsearch on their own machine. In doing this we had to retrieve the data from the cloud and perform a search within the textfields using elasticsearch. After having done that we return the results as hyperlinks to the user, taking them to the right webpage. 
 
 ## What worked and what didnt
 
