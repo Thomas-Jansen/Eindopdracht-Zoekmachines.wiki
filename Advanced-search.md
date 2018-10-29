@@ -1,5 +1,3 @@
-Let a user be able to search in several fields, also in several fields simulteanously. Queries like "return articles with a title about XXX and which are about YYY in the period ZZZ" should be possible.
-
 ## What did we do and why
 
 In order to create a search engine we have had to clean the data set given. This had to be done to be able to work with the given data without having to go through them one by one. This is done in the cleanCsv.py file. Once this hase been done we upload the code using the script commented out underneath our main file. This puts our data into elastic cloud which we can then acces anywhere. After which we ensured the advanced search by caturing all the categories from the database. When the user chooses advanced search and chooses a category, we then limit the search to documents only in this category. If the user chooses two catergories we will search within the two. 
